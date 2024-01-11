@@ -9,3 +9,5 @@ It is here that the inconsistencies began. According to Constant belief: Yvaua, 
 2. Gods and daemons are real. The avatars of Pelor and Impart Tell might not have really created all life in the universe as we know it (it's actually highly unlikely that they did), but the weight that faith lends to them grants them the power to act as mediators of reality in the way that they do. The Grandine and academic Constant belief holds that the act of completing the tower at Zenith was such an accomplishment that it allowed for the physical manifestation of the gods the people believed they would find at the top. 
 
 3. The Astral Court and the tower at Zenith are still standing. They are physical locations you can visit. There are disagreements as to whether the downfall of their respective societies really was caused by a deific war, but the fact of the matter remains: there was a sufficiently advanced nation in the astral sea before the flood. It was organized around Talicite Constant principles. The moon disappeared, and shortly thereafter, access to the astral sea was cut off for all peoples of Erets. 
+
+4. The dead do not behave as they should. 
