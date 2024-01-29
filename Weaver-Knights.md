@@ -6,10 +6,14 @@ Modern weaver knights have no formal order, and are much more akin to a sect of 
 
 No Gods, No Kings. 
 Life is too short to permit the mistreatment of others. Strike those down that would abuse the faith of their people.
+
 Time Breaks All Things. 
 The wheel of time is not immutable. Fate changes. However, there are those that choose to avoid the consequences of their own actions, or strive to preserve the status quo at a great cost. This is impermissible. When one betrays the world for their own gain, may your rebuke be swift, and your sword swifter. 
+
 This Story of Ours. 
 Speak life into the world around you. Know people and be with them. Kindle kindred hearts around the world, and bring joy through your speech when you can. Violence is a useful tool, but its goal should always be equity.
+
 The Last Knight Alive. 
 Your impact on the world begins and ends with you. For all you know, you are the only one in any given situation who can help. If you can make a difference, make it. 
+
 (This is for Lu’s paladin oath, it’s likely their primary codex would take much longer to express these sentiments.) 
